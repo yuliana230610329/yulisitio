@@ -1,0 +1,131 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color: #ffd9ec;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    width: 100%;
+}
+
+/* HEADER */
+
+header{
+    background-image: url("tulipnaes2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 250px;
+    text-align: center;
+    padding-top: 60px;
+    color: white;
+    border: 5px solid white;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+nav a {
+    background-color: #ff69b4; /* color rosa */
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    background-color: #e75480; /* rosa más oscuro */
+    transform: scale(1.05);
+}
+
+nav a:active {
+    transform: scale(0.98);
+}
+   
+
+/* MAIN */
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* SECTION */
+
+section{
+    width: 65%;
+    background-image: url("tulipanes4.jpg");
+    background-size: cover;
+    padding: 30px;
+    color: white;
+    border: 5px solid white;
+}
+
+section img{
+    width: 400px;
+    border-radius: 15px;
+    border: 4px solid white;
+}
+
+/* TABLA */
+
+table{
+    width: 80%;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 2px solid #ff66a3;
+}
+
+th{
+    background-color: #ff66a3;
+    color: white;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+}
+
+/* ASIDE */
+
+aside{
+    width: 25%;
+    background-image: url("tulipanes3.jpg");
+    background-size: cover;
+    padding: 20px;
+    color: white;
+    border: 5px solid white;
+}
+
+aside img{
+    width: 250px;
+    border-radius: 15px;
+    border: 4px solid white;
+}
+
+/* FOOTER */
+
+footer{
+    background-image: url("tulipnaes2.jpg");
+    background-size: cover;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    border: 5px solid white;
+    font-size: 18px;
+}
